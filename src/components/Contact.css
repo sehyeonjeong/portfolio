@@ -1,0 +1,65 @@
+.contact__inner {
+  max-width: 560px;
+}
+
+.contact__heading {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.contact__sub {
+  font-size: 1rem;
+  color: var(--text-sub);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+.contact__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 20px;
+  margin-bottom: 16px;
+  transition: border-color var(--ease);
+}
+
+.contact__email:hover {
+  border-color: #a89e94;
+}
+
+.contact__links {
+  display: flex;
+  gap: 12px;
+}
+
+.contact__link {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-sub);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 16px;
+  transition: color var(--ease), border-color var(--ease);
+}
+
+.contact__link:hover {
+  color: var(--text);
+  border-color: #a89e94;
+}
+
+.contact__footer {
+  margin-top: 100px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-muted);
+}
